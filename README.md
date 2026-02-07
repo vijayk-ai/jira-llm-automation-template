@@ -100,3 +100,4 @@ From inside `jira_langchain_automation`:
 ```
 
 This only runs `main.py` (generate script). Run `../.venv/bin/python automation/runner.py` afterward to execute the script.
+# jira-llm-automation-template
