@@ -1,0 +1,3 @@
+2026-02-07 13:28:57,244 - ERROR - Unexpected error: [Errno 30] Read-only file system: '/path'
+2026-02-07 13:29:42,102 - INFO - Backup successful: /Users/vijayk/GenAI/LLM_Basics/jira_langchain_automation/automation/backup/backup_20260207_132942.tar.gz
+2026-02-07 13:38:52,061 - INFO - Backup successful: /Users/vijayk/GenAI/LLM_Basics/jira_langchain_automation/automation/backup/backup_20260207_133852.tar.gz
